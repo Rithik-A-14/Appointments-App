@@ -1,0 +1,64 @@
+.appointment-item {
+  border: 1px solid #b5b7c4;
+  padding: 15px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 300px;
+  box-sizing: border-box;
+}
+
+.item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.star-button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  margin-left: 10px;
+}
+
+.star-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.item-title {
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 500;
+  color: #171f46;
+  margin: 0;
+  flex-grow: 1;
+}
+
+.appointment-date {
+  font-family: Roboto;
+  font-size: 13px;
+  font-weight: 500;
+  color: #b5b7c4;
+  margin-top: 10px;
+}
+
+@media screen and (min-width: 768px) {
+  .appointment-item {
+    padding: 20px;
+    width: 300px;
+  }
+
+  .star-icon {
+    width: 24px;
+    height: 24px;
+  }
+
+  .item-title {
+    font-size: 18px;
+  }
+
+  .appointment-date {
+    font-size: 14px;
+  }
+}

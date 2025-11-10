@@ -1,0 +1,199 @@
+* {
+  margin: 0;
+}
+
+.appointments-app-container {
+  background-image: linear-gradient(#fbc7d4, #9796f0);
+  padding: 40px 20px; 
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.appointments-card {
+  background-color: #ffffff;
+  width: 100%;
+  margin: 0 auto;
+  padding: 30px; 
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+.appointments-title {
+  color: #171f46;
+  font-weight: 500;
+  font-size: 28px; 
+  font-family: Roboto;
+  margin-bottom: 20px;
+}
+
+.appointments-form-section {
+  display: flex;
+  flex-direction: column; 
+  gap: 20px;
+}
+
+.appointment-form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 100%;
+}
+
+.input-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.input-title {
+  margin-top: 8px;
+  font-family: Roboto;
+  font-size: 14px;
+  font-weight: 500;
+  color: #171f46;
+  border: 1px solid #b5b7c4;
+  border-radius: 2px;
+  padding: 10px;
+  outline: none;
+}
+
+.label-text {
+  color: #b5b7c4;
+  font-family: Roboto;
+  font-size: 12px;
+}
+
+.add-button {
+  margin-top: 15px;
+  padding: 8px;
+  background-color: #8b5cf6;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: Roboto;
+  font-size: 14px;
+}
+
+.appointment-image {
+  width: 100%;
+  max-width: 300px; 
+  align-self: center;
+}
+
+.divider {
+  margin-top: 25px;
+  border: 1px solid #b5b7c4;
+}
+
+.appointments-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  flex-wrap: wrap; 
+  gap: 10px; 
+}
+
+.appointments-heading {
+  font-family: Roboto;
+  font-size: 24px;
+  font-weight: 500;
+  color: #171f46;
+}
+
+.starred-filter-btn {
+  margin-top: 10px;
+  color: #9897f0;
+  background-color: transparent;
+  border: 1px solid #9796f0;
+  font-family: Roboto;
+  font-size: 14px;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.starred-filter-btn.active {
+  background-color: #9796f0;
+  color: #ffffff;
+}
+
+.appointments-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+@media screen and (max-width: 768px) {
+  .appointments-app-container {
+    padding: 30px;
+  }
+
+  .appointments-card {
+    padding: 30px;
+  }
+
+  .appointments-title {
+    font-size: 24px;
+  }
+
+  .appointments-form-section {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .appointment-form {
+    max-width: 400px;
+  }
+
+  .add-button {
+    width: 50px;
+  }
+
+  .appointment-image {
+    display: none;
+  }
+
+  .appointments-heading {
+    font-size: 20px;
+  }
+
+  .appointments-list {
+    gap: 20px;
+  }
+}
+
+@media screen and (min-width: 769px) {
+  .appointments-app-container {
+    padding: 100px 40px;
+  }
+
+  .appointments-card {
+    padding: 50px;
+  }
+
+  .add-button {
+    width: 70px;
+  }
+
+  .appointments-title {
+    font-size: 35px;
+  }
+
+  .appointment-image {
+    width: 400px;
+  }
+
+  .appointments-heading {
+    font-size: 28px;
+  }
+
+  .appointments-list {
+    gap: 20px;
+  }
+}
